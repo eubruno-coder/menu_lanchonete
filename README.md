@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-banner.svg" alt="PORTAL DE PEDIDOS — MENU · CART · WHATSAPP CHECKOUT" width="100%"></p>
+
 # Portal de pedidos
 
 Interface web para consultar um cardápio, personalizar produtos e preparar um pedido para envio pelo WhatsApp.
@@ -22,7 +24,31 @@ Interface web para consultar um cardápio, personalizar produtos e preparar um p
 - [Histórico de evolução](#historico-de-evolucao)
 - [Regras do repositório](#regras-do-repositorio)
 
+- [Visão visual](#visao-visual)
 ---
+
+## Visão visual
+
+### Experiência do produto
+
+A interface publicada apresenta catálogo, personalização, carrinho e preparação de comanda. O envio é concluído pelo WhatsApp; esta versão não processa pagamentos nem oferece painel SaaS para o lojista.
+
+**Acessar:** [Portal de pedidos publicado](https://eubruno-coder.github.io/menu_lanchonete/)
+
+### Arquitetura e fluxo
+
+```mermaid
+flowchart LR
+  C["Cardápio"] --> CART["Carrinho"]
+  CART --> CUSTOM["Personalização e observações"]
+  CUSTOM --> CHECK["Checkout · entrega/retirada"]
+  CHECK --> MSG["Resumo da comanda"]
+  MSG --> WA["WhatsApp da loja"]
+  CART <--> LOCAL["Snapshot local no navegador"]
+```
+
+---
+
 
 ## Funcionalidades
 
