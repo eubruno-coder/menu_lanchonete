@@ -9,6 +9,21 @@ Interface web para consultar um cardápio, personalizar produtos e preparar um p
 
 ---
 
+## Navegação
+
+- [Funcionalidades](#funcionalidades)
+- [Experiência mobile-first — V0.3](#experiencia-mobile-first-v03)
+- [Estado atual](#estado-atual)
+- [Estrutura](#estrutura)
+- [Dados e configuração](#dados-e-configuracao)
+- [Executar](#executar)
+- [Configuração e integração](#configuracao-e-integracao)
+- [Próximas etapas — evolução para SaaS](#proximas-etapas-evolucao-para-saas)
+- [Histórico de evolução](#historico-de-evolucao)
+- [Regras do repositório](#regras-do-repositorio)
+
+---
+
 ## Funcionalidades
 
 - Cardápio por categorias e carrinho com controle de quantidades.
